@@ -33,10 +33,11 @@ def generate_executive_pdf(
     # Executive Branding in PDF
     story.append(Paragraph("JDMC Services: Healthcare Infrastructure & AI-Ops ROI Report", styles["Title"]))
     story.append(Spacer(1, 12))
+    story.append(Paragraph("FICTIONAL DEMONSTRATION - illustrative estimates, not measured savings or net ROI. No confidential organizational information should be included.", styles["BodyText"]))
     story.append(Paragraph("Strategic Assessment for Infrastructure Modernization & Operational Efficiency", styles["Heading2"]))
     story.append(Spacer(1, 12))
-    story.append(Paragraph(f"Current Estimated Annual Operational Leak: ${roi_annual_loss:,.0f}", styles["BodyText"]))
-    story.append(Paragraph(f"Target Recoverable ROI: ${roi_potential_savings:,.0f}", styles["BodyText"]))
+    story.append(Paragraph(f"Illustrative Annual Gross Labor Value: ${roi_annual_loss:,.0f}", styles["BodyText"]))
+    story.append(Paragraph(f"Illustrative Potential Capacity Value: ${roi_potential_savings:,.0f}", styles["BodyText"]))
     story.append(Spacer(1, 12))
     story.append(Paragraph(f"Book Infrastructure Strategy Review: {BASE_URL}", styles["BodyText"]))
     
@@ -47,14 +48,16 @@ def generate_executive_pdf(
 # -----------------------------
 # Main Dashboard
 # -----------------------------
-st.title("Healthcare Infrastructure & AI-Ops ROI Evaluator")
+st.title("Infrastructure & AI-Ops Scenario Calculator")
+st.warning("Public demonstration: use fictional inputs only. Do not submit employer/client information, real operational metrics, patient/student data, credentials, or internal configurations.")
+st.caption("Illustrative gross labor-capacity estimates, not measured savings or net ROI. Hosting logs, telemetry, and retention require separate review.")
 st.caption("JDMC Services LLC | Infrastructure Governance • Telecom Orchestration • Operational Efficiency")
 
 # ROI Calculator Container
 with st.container(border=True):
     st.header("💰 Infrastructure & Automation ROI Calculator")
     st.markdown("""
-    Use this tool to quantify the impact of manual workflows across your IT, Telecom, and Clinical Operations.
+    Use fictional values to explore a hypothetical manual-workflow scenario.
     """)
     
     colROI1, colROI2 = st.columns(2)
@@ -95,8 +98,8 @@ with st.container(border=True):
     st.divider()
     
     colM1, colM2 = st.columns(2)
-    colM1.error(f"### Annual Operational Leak: ${roi_annual_loss:,.0f}")
-    colM2.success(f"### Potential Recoverable ROI: ${roi_potential_savings:,.0f}")
+    colM1.error(f"### Illustrative Annual Gross Labor Value: ${roi_annual_loss:,.0f}")
+    colM2.success(f"### Illustrative Potential Capacity Value: ${roi_potential_savings:,.0f}")
 
 st.divider()
 
